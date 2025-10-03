@@ -1,0 +1,115 @@
+/* خلفية الفيديو */
+#bg-video {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* طبقة شفافة فوق الفيديو */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 20, 0.7);
+  z-index: -1;
+}
+
+/* إعدادات عامة */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Cairo", sans-serif;
+  color: #fff;
+  background: #000;
+  overflow-x: hidden;
+}
+
+h1, h2 {
+  text-align: center;
+  text-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+  animation: glow 2s infinite alternate;
+}
+
+p, li, blockquote {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+section {
+  padding: 60px 20px;
+  margin: 30px auto;
+  max-width: 1000px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  transition: transform 0.5s;
+}
+section:hover {
+  transform: scale(1.02);
+}
+
+/* تأثير التوهج */
+@keyframes glow {
+  from { text-shadow: 0 0 10px #0ff; }
+  to { text-shadow: 0 0 40px #ff00ff, 0 0 60px #0ff; }
+}
+
+/* الهيدر */
+header {
+  padding: 100px 20px 50px;
+  background: linear-gradient(135deg, #0ff3, #f0f3);
+  border-bottom: 2px solid #0ff;
+}
+
+/* الاقتباسات */
+blockquote {
+  border-left: 4px solid #0ff;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background: rgba(0, 255, 255, 0.05);
+  border-radius: 10px;
+  font-style: italic;
+  text-shadow: 0 0 10px #0ff;
+}
+
+/* الفوتر */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  border-top: 2px solid #0ff;
+  font-size: 1rem;
+}
+
+/* 🌌 أنيميشن النجوم */
+.stars {
+  width: 2px;
+  height: 2px;
+  background: white;
+  position: absolute;
+  border-radius: 50%;
+  animation: twinkle 3s infinite ease-in-out;
+}
+@keyframes twinkle {
+  0% { opacity: 0; transform: scale(0.5);}
+  50% { opacity: 1; transform: scale(1);}
+  100% { opacity: 0; transform: scale(0.5);}
+}
+
+/* زر الروابط */
+a {
+  color: #0ff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+a:hover {
+  color: #ff0;
+  text-shadow: 0 0 10px #ff0, 0 0 20px #0ff;
+}
